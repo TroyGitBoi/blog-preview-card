@@ -1,0 +1,114 @@
+/* ******************** */
+/* Правила @font-face */
+/* ******************** */
+@font-face {
+    font-family: "Figtree";
+    src: url("assets/fonts/Figtree-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Figtree";
+    src: url("assets/fonts/Figtree-ExtraBold.ttf") format("truetype");
+    font-weight: 800;
+    font-style: normal;
+}
+
+/* ******************** */
+/* Загальні стилі */
+/* ******************** */
+body {
+    background-color: hsl(47, 88%, 88%); /* Оновлений колір фону */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Figtree", sans-serif;
+    margin: 0;
+}
+
+/* ******************** */
+/* Стилі для картки */
+/* ******************** */
+.card {
+    display: flex;
+    flex-direction: column;
+    max-width: 384px;
+    padding: 24px;
+    background-color: hsl(0, 0%, 100%);
+    border: 1px solid hsl(0, 0%, 7%);
+    border-radius: 20px;
+    box-shadow: 8px 8px 0px 0px hsl(0, 0%, 7%);
+    box-sizing: border-box;
+}
+
+/* Стилі для зображення */
+.card__image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+
+/* Стилі для контенту */
+.card__content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Стилі для категорії */
+.card__category {
+    background-color: hsl(47, 88%, 63%);
+    color: hsl(0, 0%, 7%);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.875em;
+    font-weight: 800;
+    align-self: flex-start;
+}
+
+/* Стилі для заголовка */
+.card__title {
+    font-size: 1.5em;
+    font-weight: 800;
+    color: hsl(0, 0%, 7%);
+    margin: 0;
+    transition: color 0.2s ease-in-out;
+}
+
+.card__title:hover {
+    color: hsl(47, 88%, 63%);
+    cursor: pointer;
+}
+
+/* Стилі для тексту */
+.card__text {
+    font-size: 1em;
+    color: hsl(0, 0%, 50%);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Стилі для блоку автора */
+.card__author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+/* Стилі для аватара */
+.author__avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
+
+/* Стилі для імені автора */
+.author__name {
+    font-weight: 800;
+    color: hsl(0, 0%, 7%);
+    margin: 0;
+}
